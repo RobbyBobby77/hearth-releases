@@ -3,66 +3,12 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Hearth Privacy</title>
-  <meta name="description" content="What Hearth stores, what it sends, and to whom.">
-  <link rel="icon" href="assets/logo.svg">
-  <link rel="stylesheet" href="assets/info.css">
-  <style>
-    .updated { margin: 0; font-size: .92rem; }
-    table { width: 100%; border-collapse: collapse; margin-top: .6rem; font-size: .95rem; }
-    th, td { text-align: left; vertical-align: top; padding: .55rem .6rem; border-bottom: 1px solid var(--line); }
-    th { color: var(--fg); font-weight: 600; }
-    td { color: var(--dim); }
-    code { font-family: "Cascadia Mono", Consolas, monospace; font-size: .9em; overflow-wrap: anywhere; }
-    @media (max-width: 560px) { table, thead, tbody, tr, th, td { display: block; } thead { display: none; } td { border: 0; padding: .15rem 0; } tr { border-bottom: 1px solid var(--line); padding: .6rem 0; } }
-  </style>
+  <title>Hearth has moved</title>
+  <link rel="canonical" href="https://robbybobby77.github.io/hearth/privacy.html">
+  <meta http-equiv="refresh" content="0; url=https://robbybobby77.github.io/hearth/privacy.html">
+  <script>location.replace("https://robbybobby77.github.io/hearth/privacy.html" + location.hash);</script>
 </head>
 <body>
-  <main>
-    <header><a href="./"><img src="assets/logo.svg" alt="" width="28" height="28"> Hearth</a></header>
-
-    <h1>Privacy</h1>
-    <p class="updated">Last updated 25 November 2026</p>
-
-    <div class="summary">
-      <p><strong>Short version:</strong> Hearth runs on your PC. There is no Hearth account, no Hearth server, no analytics and no tracking. Hearth only talks to the services listed below, and only to do what you asked.</p>
-    </div>
-
-    <h2>What Hearth connects to</h2>
-    <table>
-      <thead><tr><th>Service</th><th>Why</th><th>What is sent</th></tr></thead>
-      <tbody>
-        <tr><td><strong>Nexus Mods</strong></td><td>Browsing mods, downloads, collections, update checks</td><td>Your Nexus Mods API key or sign-in, and the ids of the mods and files you look at or download. The built-in browser is the Nexus Mods website itself, and its cookies stay on your PC.</td></tr>
-        <tr><td><strong>GitHub</strong></td><td>Checking for Hearth updates; downloading the LOOT masterlist for load-order sorting</td><td>A normal web request for the update file or masterlist. No personal details.</td></tr>
-        <tr><td><strong>Steam's image server</strong></td><td>Game artwork</td><td>A request for a game's public header image.</td></tr>
-      </tbody>
-    </table>
-    <p>Mods themselves come from the download servers Nexus Mods hands Hearth for each file.</p>
-
-    <h2>What Hearth stores on your PC</h2>
-    <ul>
-      <li><strong>Your Nexus Mods credentials</strong> are kept in Windows Credential Manager, never in Hearth's own files or logs.</li>
-      <li><strong>Settings, your mod list, profiles and downloads</strong> are kept in Hearth's folder under <code>%APPDATA%\Hearth</code>.</li>
-      <li><strong>Log files</strong> help with troubleshooting. They stay on your PC and are never uploaded.</li>
-      <li><strong>The built-in browser</strong> keeps its cookies and cache in Hearth's local app-data folder, like any browser.</li>
-    </ul>
-    <p>Uninstalling Hearth removes the program. To remove your data too, delete <code>%APPDATA%\Hearth</code>, and remove the Hearth entries from Windows Credential Manager.</p>
-
-    <p>Earlier versions offered Ask Hearth, an optional AI assistant. It has been removed. If you saved a key for it, you can delete the 'Hearth Mod Manager' entries ending in '-api-key' in Windows Credential Manager. Keep the <code>nexus-api-key</code> entry for Nexus Mods. To remove old chats, delete the <code>assistant</code> folder inside <code>%APPDATA%\Hearth</code>.</p>
-
-    <h2>Problem reports</h2>
-    <p>"Report a problem" creates a zip file on your PC. Before saving it, Hearth removes your Windows user name, folder paths, computer name, email addresses and keys, and shows you exactly what is included. Nothing is sent anywhere unless you choose to share the file yourself.</p>
-
-    <h2>What Hearth never does</h2>
-    <ul>
-      <li>It never sells, shares or collects your data, and there is no telemetry.</li>
-      <li>It never changes your game folder until you turn a mod on, and it can put the folder back the way it was.</li>
-      <li>It never clicks downloads on Nexus Mods for you.</li>
-    </ul>
-
-    <h2>Questions</h2>
-    <p>Open an issue on the <a href="https://github.com/RobbyBobby77/hearth-releases/issues">Hearth downloads page</a>.</p>
-    <p><a href="credits.html">About &amp; credits</a></p>
-  </main>
+  <p>Hearth's website has moved to <a href="https://robbybobby77.github.io/hearth/privacy.html">https://robbybobby77.github.io/hearth/privacy.html</a>.</p>
 </body>
 </html>
